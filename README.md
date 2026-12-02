@@ -1,13 +1,18 @@
-DevOps and platform engineer. i love OSS :)
+Alok Ranjan (ryu). DevOps and platform engineer at [OmniDimension](https://omnidim.io).
 
-At [OmniDimension](https://omnidim.io) I build the voice AI product and the infra it runs on: telephony, CI/CD, observability.
+I build voice AI infrastructure: the call pipeline, SIP and telephony, CI/CD and observability.
+I also built OmniDimension's [MCP server](https://github.com/Omnidim/omnidim-mcp-cloud), hosted at mcp.omnidim.io with OAuth 2.1 sign-in.
 
-## Open source
+## My own projects
 
-- [kage](https://github.com/aloki-alok/kage): your own Claude Code, from any channel. Tag it in a thread and it replies there.
-- [crwl.sh](https://crwl.sh): agent-readiness scanner
-- [mctop](https://mctop.org): terminal client for MCP servers
-- [mcpify](https://github.com/aloki-alok/mcpify): OpenAPI spec to MCP server
+- [mcpify](https://github.com/aloki-alok/mcpify): turn an OpenAPI spec into an MCP server
+- [mctop](https://mctop.org): a terminal client for MCP servers, with CI contract tests
+- [kage](https://github.com/aloki-alok/kage): your own Claude Code, reachable from Slack and more (source-available, noncommercial license)
+- [crwl.sh](https://crwl.sh): scores how ready a site is for AI agents and answer engines
+
+## Writing
+
+[alokranjan.me/blog](https://alokranjan.me/blog)
 
 ## Stack
 
