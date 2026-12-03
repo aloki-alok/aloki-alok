@@ -5,9 +5,9 @@ I also built OmniDimension's [MCP server](https://github.com/Omnidim/omnidim-mcp
 
 ## My own projects
 
+- [kage](https://github.com/aloki-alok/kage): your own Claude Code, reachable from Slack and more (source-available, noncommercial license)
 - [mcpify](https://github.com/aloki-alok/mcpify): turn an OpenAPI spec into an MCP server
 - [mctop](https://mctop.org): a terminal client for MCP servers, with CI contract tests
-- [kage](https://github.com/aloki-alok/kage): your own Claude Code, reachable from Slack and more (source-available, noncommercial license)
 - [crwl.sh](https://crwl.sh): scores how ready a site is for AI agents and answer engines
 
 ## Writing
