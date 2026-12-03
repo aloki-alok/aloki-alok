@@ -1,8 +1,5 @@
 Alok Ranjan (ryu). DevOps and platform engineer at [OmniDimension](https://omnidim.io).
 
-I build voice AI infrastructure: the call pipeline, SIP and telephony, CI/CD and observability.
-I also built OmniDimension's [MCP server](https://github.com/Omnidim/omnidim-mcp-cloud), hosted at mcp.omnidim.io with OAuth 2.1 sign-in.
-
 ## My own projects
 
 - [kage](https://github.com/aloki-alok/kage): your own Claude Code, reachable from Slack and more (source-available, noncommercial license)
