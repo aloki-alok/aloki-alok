@@ -1,22 +1,7 @@
-Alok Ranjan (ryu). DevOps and platform engineer at [OmniDimension](https://omnidim.io).
+hi, i'm Alok Ranjan (^_^)/
 
-## My own projects
+I build voice agents at [OmniDimension](https://omnidim.io), including the API, the MCP server and SIP telephony.
 
-- [kage](https://github.com/aloki-alok/kage): your own Claude Code, reachable from Slack and more (source-available, noncommercial license)
-- [mcpify](https://github.com/aloki-alok/mcpify): turn an OpenAPI spec into an MCP server
-- [mctop](https://mctop.org): a terminal client for MCP servers, with CI contract tests
-- [crwl.sh](https://crwl.sh): scores how ready a site is for AI agents and answer engines
+In my free time I make my own tools: [kage](https://github.com/aloki-alok/kage), [mctop](https://mctop.org) and [crwl.sh](https://crwl.sh).
 
-## Writing
-
-[alokranjan.me/blog](https://alokranjan.me/blog)
-
-## Stack
-
-Python · TypeScript · Go · AWS · Docker · GitHub Actions · Grafana · Asterisk
-
-[alokranjan.me](https://alokranjan.me) · [X](https://x.com/aloki_alok) · [LinkedIn](https://linkedin.com/in/ryulore) · [@ryu-ryuk](https://github.com/ryu-ryuk)
-
-<br><br>
-
-<img src="ascii-field.svg" alt="alok, drawn in ASCII" width="100%">
+I write at [alokranjan.me](https://alokranjan.me). Elsewhere I'm [@aloki_alok](https://x.com/aloki_alok) on X and [ryulore](https://linkedin.com/in/ryulore) on LinkedIn.
