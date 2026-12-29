@@ -1,7 +1,7 @@
-hi, i'm Alok Ranjan (^_^)/
+hi, i'm alok (^_^)/
 
-I build voice agents at [OmniDimension](https://omnidim.io), including the API, the MCP server and SIP telephony.
+i'm a founding engineer at [OmniDimension](https://omnidim.io). i build AI agents that make and answer phone calls
 
-In my free time I make my own tools: [kage](https://github.com/aloki-alok/kage), [mctop](https://mctop.org) and [crwl.sh](https://crwl.sh).
+i also made [kage](https://github.com/aloki-alok/kage), an AI agent that works all day on its own, [mctop](https://mctop.org), which tests MCP servers, and [crwl.sh](https://crwl.sh), which checks if AI agents can use your website
 
-I write at [alokranjan.me](https://alokranjan.me). Elsewhere I'm [@aloki_alok](https://x.com/aloki_alok) on X and [ryulore](https://linkedin.com/in/ryulore) on LinkedIn.
+i write at [alokranjan.me](https://alokranjan.me). say hi on [X](https://x.com/aloki_alok) or [LinkedIn](https://linkedin.com/in/ryulore)
